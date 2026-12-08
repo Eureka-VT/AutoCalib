@@ -1,0 +1,1 @@
+"""AutoCalib portable desktop application."""

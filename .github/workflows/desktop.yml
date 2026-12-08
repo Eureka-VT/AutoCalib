@@ -1,0 +1,41 @@
+name: Portable desktop packages
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'gui-v*'
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-22.04
+            artifact: AutoCalib-ubuntu-x86_64
+          - os: windows-2022
+            artifact: AutoCalib-windows-x86_64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: |
+            requirements-gui.txt
+            requirements-package.txt
+      - name: Linux desktop libraries
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y binutils libgl1 libegl1 libxcb-cursor0 libxkbcommon-x11-0
+      - run: python -m pip install -r requirements-package.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/package_desktop.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: dist/AutoCalib-*
+          if-no-files-found: error
