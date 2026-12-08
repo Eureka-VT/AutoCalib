@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "model": "pinhole",
+  "units": "m",
+  "image_size": [
+    1920,
+    1080
+  ],
+  "swap_sides": false,
+  "square_size_mm": 30.0,
+  "inner_corners": [
+    8,
+    5
+  ],
+  "convention": "X_right = R_left_to_right * X_left + T_left_to_right_m; names follow calibration slots, not assumed physical ordering",
+  "R_left_to_right": [
+    [
+      0.9999995897858517,
+      0.0003270872144819912,
+      -0.0008446550080241547
+    ],
+    [
+      -0.00032750658553233765,
+      0.999999823158639,
+      -0.0004964092334576197
+    ],
+    [
+      0.0008444924895408026,
+      0.000496685659901153,
+      0.99999952006778
+    ]
+  ],
+  "T_left_to_right_m": [
+    0.04005726548636577,
+    6.443301640809466e-05,
+    -0.00020960201319796556
+  ],
+  "baseline_m": 0.04005786568032214,
+  "left_camera": {
+    "K": [
+      [
+        880.7747404818248,
+        0.0,
+        930.741000925401
+      ],
+      [
+        0.0,
+        881.3041692656067,
+        526.9947285031154
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      -0.34988357789070973,
+      0.1566863989410071,
+      0.00019202453613709287,
+      -0.00024466045790762925,
+      -0.037156477618359114
+    ]
+  },
+  "right_camera": {
+    "K": [
+      [
+        875.0853664522824,
+        0.0,
+        968.7772816727047
+      ],
+      [
+        0.0,
+        875.8321474469432,
+        550.3431934749814
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "D": [
+      -0.35629541831459843,
+      0.17302160232940705,
+      0.000382522001515765,
+      0.0004115042342086701,
+      -0.04839534791313351
+    ]
+  },
+  "source": {
+    "project": "AUV_Camera_Calibration/outputs/calibration_gst_01",
+    "opencv_version": "4.10.0",
+    "sha256": {
+      "front_left.json": "2d998395bcc435b78efdf314b6ab74448c3e71bd05f6b69593eb7ddb076e92de",
+      "front_right.json": "b7daacc94857df57996bb2db39a14074cdb4d562e088e987b3dca72e9907c7f1",
+      "observations.json": "ca9cec73d94df9487a06263a0971003a8fcb767aa6ff0a7159b1e62ff1b4a52f",
+      "configuration.json": "c68901a605ae2dee6ce6e64a46bbeb9df9f4890f234a515b57efa9f529aa43ba",
+      "report.json": "80d6ce61c3d4badbfdbea0e6adaa0154903817107bda9b18b40d92d637ff84cd"
+    }
+  },
+  "validation": {
+    "training_rms_px": 0.2968346435526467,
+    "holdout_vertical_rms_px": 0.3007632134786217,
+    "note": "Stereo-only holdout; monocular intrinsics may include these views. Not a measured range accuracy or underwater validation.",
+    "views": [
+      {
+        "id": "000000.png",
+        "set": "holdout",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.17605522274971008
+      },
+      {
+        "id": "000002.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.2512137293815613
+      },
+      {
+        "id": "000003.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.30941346287727356
+      },
+      {
+        "id": "000004.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.2796032130718231
+      },
+      {
+        "id": "000005.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.3390098214149475
+      },
+      {
+        "id": "000006.png",
+        "set": "holdout",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.23099716007709503
+      },
+      {
+        "id": "000009.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.2050369828939438
+      },
+      {
+        "id": "000011.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.3799619972705841
+      },
+      {
+        "id": "000012.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.22738870978355408
+      },
+      {
+        "id": "000013.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.2464466094970703
+      },
+      {
+        "id": "000015.png",
+        "set": "holdout",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.3216405510902405
+      },
+      {
+        "id": "000016.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.319871723651886
+      },
+      {
+        "id": "000021.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.16985568404197693
+      },
+      {
+        "id": "000022.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.22010163962841034
+      },
+      {
+        "id": "000023.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.1098048985004425
+      },
+      {
+        "id": "000024.png",
+        "set": "holdout",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.1434938609600067
+      },
+      {
+        "id": "000025.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.08664035052061081
+      },
+      {
+        "id": "000026.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.14328524470329285
+      },
+      {
+        "id": "000027.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.11361362785100937
+      },
+      {
+        "id": "000028.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.12602365016937256
+      },
+      {
+        "id": "000030.png",
+        "set": "holdout",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.4938565492630005
+      },
+      {
+        "id": "000031.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.1335265189409256
+      },
+      {
+        "id": "000032.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.24785256385803223
+      },
+      {
+        "id": "000033.png",
+        "set": "training",
+        "right_corners_reversed": false,
+        "vertical_rms_px": 0.2019733190536499
+      }
+    ],
+    "rejected": [
+      {
+        "id": "000001.png",
+        "reason": "not detected in both eyes"
+      },
+      {
+        "id": "000007.png",
+        "reason": "not detected in both eyes"
+      },
+      {
+        "id": "000008.png",
+        "reason": "not detected in both eyes"
+      },
+      {
+        "id": "000010.png",
+        "reason": "original monocular outlier"
+      },
+      {
+        "id": "000014.png",
+        "reason": "original monocular outlier"
+      },
+      {
+        "id": "000017.png",
+        "reason": "not detected in both eyes"
+      },
+      {
+        "id": "000018.png",
+        "reason": "not detected in both eyes"
+      },
+      {
+        "id": "000019.png",
+        "reason": "original monocular outlier"
+      },
+      {
+        "id": "000020.png",
+        "reason": "original monocular outlier"
+      },
+      {
+        "id": "000029.png",
+        "reason": "not detected in both eyes"
+      }
+    ]
+  }
+}

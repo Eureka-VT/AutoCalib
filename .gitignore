@@ -1,0 +1,12 @@
+/deps/*
+!/deps/packages.txt
+/bin/
+/build/
+/logs/
+/.runtime/
+/.vscode/
+__pycache__/
+*.py[cod]
+core
+core.*
+.env

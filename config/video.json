@@ -1,0 +1,68 @@
+{
+  "video": {
+    "enabled": true,
+    "streams": [
+      {
+        "name": "stereo_raw",
+        "url": "rtsp://127.0.0.1:8554/raw",
+        "device": "/dev/v4l/by-id/usb-XHH-260413-FAY_HS_CAMERA1080_01.00.00-video-index0",
+        "width": 3840,
+        "height": 1080,
+        "fps": 30,
+        "format": "mjpg",
+        "output_format": "h264",
+        "bitrate_kbps": 8000,
+        "local_jpeg": {
+          "enabled": false,
+          "host": "127.0.0.1",
+          "port": 18600
+        }
+      },
+      {
+        "name": "stereo_undistorted",
+        "source": "stereo_raw",
+        "processing": "undistort",
+        "url": "rtsp://127.0.0.1:8554/undistorted",
+        "output_format": "h264",
+        "bitrate_kbps": 8000,
+        "jpeg_quality": 90,
+        "calibration": {
+          "left": "calibration/stereo/front_left.json",
+          "right": "calibration/stereo/front_right.json",
+          "swap_sides": false
+        },
+        "local_jpeg": {
+          "enabled": false,
+          "host": "127.0.0.1",
+          "port": 18601
+        },
+        "center_range": {
+          "enabled": true,
+          "extrinsics": "calibration/stereo/extrinsics.json",
+          "match_width": 640,
+          "num_disparities": 128,
+          "min_distance_m": 0.15,
+          "max_distance_m": 10.0
+        }
+      },
+      {
+        "name": "stereo_rectified",
+        "source": "stereo_raw",
+        "processing": "rectify",
+        "url": "rtsp://127.0.0.1:8554/rectified",
+        "output_format": "h264",
+        "bitrate_kbps": 8000,
+        "jpeg_quality": 90,
+        "calibration": {
+          "left": "calibration/usb_20261208_112508/front_left.json",
+          "right": "calibration/usb_20261208_112508/front_right.json",
+          "extrinsics": "calibration/usb_20261208_112508/extrinsics.json",
+          "swap_sides": false
+        },
+        "local_jpeg": {
+          "enabled": false
+        }
+      }
+    ]
+  }
+}

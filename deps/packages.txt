@@ -1,0 +1,323 @@
+正在读取软件包列表...
+正在分析软件包的依赖关系树...
+正在读取状态信息...
+pkg-config 已经是最新版 (0.29.2-1ubuntu3)。
+pkg-config 已设置为手动安装。
+下列软件包是自动安装的并且现在不需要了：
+  libfwupd2 libfwupdplugin5 libgcab-1.0-0 libsmbios-c2
+使用'apt autoremove'来卸载它(它们)。
+将会同时安装下列软件：
+  binutils binutils-common binutils-x86-64-linux-gnu g++-11 gcc gcc-11
+  gdal-data gir1.2-gst-plugins-base-1.0 gir1.2-gst-rtsp-server-1.0
+  gir1.2-gudev-1.0 gstreamer1.0-plugins-bad libaec0 libarmadillo10 libarpack2
+  libasan6 libavcodec-dev libavfilter7 libavformat-dev libavutil-dev
+  libbinutils libblas3 libblkid-dev libblosc1 libbs2b0 libc-dev-bin libc6-dev
+  libcc1-0 libcfitsio9 libcharls2 libcrypt-dev libctf-nobfd0 libctf0
+  libdc1394-dev libde265-0 libdeflate-dev libdrm-dev libdw-dev libegl-dev
+  libelf-dev libexif-dev libffi-dev libflite1 libfluidsynth3 libfreeaptx0
+  libfreexl1 libfyba0 libgbm-dev libgcc-11-dev libgdal30 libgdcm-dev
+  libgdcm3.0 libgeos-c1v5 libgeos3.10.2 libgeotiff5 libgfortran5 libgl-dev
+  libgles-dev libgles1 libglib2.0-dev libglib2.0-dev-bin libglx-dev
+  libgphoto2-dev libgstreamer-plugins-bad1.0-0 libgstrtspserver-1.0-0
+  libgudev-1.0-dev libgupnp-igd-1.0-4 libhdf4-0-alt libhdf5-103-1
+  libhdf5-hl-100 libheif1 libilmbase-dev libilmbase25 libinstpatch-1.0-2
+  libitm1 libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev libjsoncpp25
+  libkmlbase1 libkmldom1 libkmlengine1 liblapack3 libldacbt-enc2 liblilv-0-0
+  liblsan0 libltc11 liblzma-dev libminizip1 libmjpegutils-2.1-0 libmodplug1
+  libmount-dev libmpeg2encpp-2.1-0 libmplex2-2.1-0 libmysqlclient21
+  libnetcdf19 libnice10 libnsl-dev libodbc2 libodbcinst2 libogdi4.1
+  libopenal-data libopenal1 libopencore-amrnb0 libopencore-amrwb0
+  libopencv-calib3d4.5d libopencv-core4.5d libopencv-features2d-dev
+  libopencv-features2d4.5d libopencv-flann-dev libopencv-flann4.5d
+  libopencv-highgui-dev libopencv-highgui4.5d libopencv-imgcodecs4.5d
+  libopencv-imgproc4.5d libopencv-ml-dev libopencv-ml4.5d
+  libopencv-videoio-dev libopencv-videoio4.5d libopenexr-dev libopenexr25
+  libopenh264-6 libopenni2-0 liborc-0.4-dev liborc-0.4-dev-bin
+  libpciaccess-dev libpcre16-3 libpcre2-dev libpcre2-posix3 libpcre3-dev
+  libpcre32-3 libpcrecpp0v5 libpng-dev libpocketsphinx3 libpq5 libproj22
+  libpthread-stubs0-dev libqhull-r8.0 libqrencode4 libquadmath0 libraw1394-dev
+  librttopo1 librubberband2 libselinux1-dev libsepol-dev libserd-0-0
+  libsidplay1v5 libsocket++1 libsord-0-0 libsoundtouch1 libspandsp2
+  libspatialite7 libsphinxbase3 libsratom-0-0 libsrtp2-1 libstdc++-11-dev
+  libsuperlu5 libswresample-dev libswscale-dev libsz2 libtbb-dev libtbb12
+  libtbb2 libtbbmalloc2 libtiff-dev libtiffxx5 libtirpc-dev libtsan0 libubsan1
+  libudev-dev libunwind-dev liburiparser1 libv4l2rds0 libvidstab1.1
+  libvo-aacenc0 libvo-amrwbenc0 libwayland-bin libwayland-dev libwildmidi2
+  libx11-dev libx11-xcb-dev libxau-dev libxcb1-dev libxdmcp-dev libxerces-c3.2
+  libzbar0 libzimg2 libzxingcore1 linux-libc-dev mysql-common proj-data
+  python3-distutils python3-lib2to3 rpcsvc-proto timgm6mb-soundfont
+  unixodbc-common uuid-dev x11proto-dev xorg-sgml-doctools xtrans-dev
+  zlib1g-dev
+建议安装：
+  binutils-doc g++-multilib g++-11-multilib gcc-11-doc gcc-multilib make
+  manpages-dev autoconf automake libtool flex bison gcc-doc gcc-11-multilib
+  gcc-11-locales frei0r-plugins glibc-doc geotiff-bin gdal-bin libgeotiff-epsg
+  libgirepository1.0-dev libglib2.0-doc libxml2-utils gstreamer1.0-doc
+  libhdf4-doc libhdf4-alt-dev hdf4-tools liblzma-doc odbc-postgresql tdsodbc
+  ogdi-bin libportaudio2 liborc-0.4-doc proj-bin libraw1394-doc serdi
+  sidplay-base sordi libstdc++-11-doc libtbb-doc libwayland-doc
+  libwildmidi-config libx11-doc libxcb-doc fluid-soundfont-gm
+推荐安装：
+  manpages-dev libc-devtools libexif-doc proj-bin libpng-tools
+  pocketsphinx-en-us libraw1394-tools libmagickcore-6.q16-6-extra
+下列【新】软件包将被安装：
+  binutils binutils-common binutils-x86-64-linux-gnu g++ g++-11 gcc gcc-11
+  gdal-data gir1.2-gst-plugins-base-1.0 gir1.2-gst-rtsp-server-1.0
+  gir1.2-gudev-1.0 gstreamer1.0-libav gstreamer1.0-plugins-bad
+  gstreamer1.0-plugins-ugly libaec0 libarmadillo10 libarpack2 libasan6
+  libavcodec-dev libavfilter7 libavformat-dev libavutil-dev libbinutils
+  libblas3 libblkid-dev libblosc1 libbs2b0 libc-dev-bin libc6-dev libcc1-0
+  libcfitsio9 libcharls2 libcrypt-dev libctf-nobfd0 libctf0 libdc1394-dev
+  libde265-0 libdeflate-dev libdrm-dev libdw-dev libegl-dev libelf-dev
+  libexif-dev libffi-dev libflite1 libfluidsynth3 libfreeaptx0 libfreexl1
+  libfyba0 libgbm-dev libgcc-11-dev libgdal30 libgdcm-dev libgdcm3.0
+  libgeos-c1v5 libgeos3.10.2 libgeotiff5 libgfortran5 libgl-dev libgles-dev
+  libgles1 libglib2.0-dev libglib2.0-dev-bin libglx-dev libgphoto2-dev
+  libgstreamer-plugins-bad1.0-0 libgstreamer-plugins-base1.0-dev
+  libgstreamer1.0-dev libgstrtspserver-1.0-0 libgstrtspserver-1.0-dev
+  libgudev-1.0-dev libgupnp-igd-1.0-4 libhdf4-0-alt libhdf5-103-1
+  libhdf5-hl-100 libheif1 libilmbase-dev libilmbase25 libinstpatch-1.0-2
+  libitm1 libjbig-dev libjpeg-dev libjpeg-turbo8-dev libjpeg8-dev
+  libjsoncpp-dev libjsoncpp25 libkmlbase1 libkmldom1 libkmlengine1 liblapack3
+  libldacbt-enc2 liblilv-0-0 liblsan0 libltc11 liblzma-dev libminizip1
+  libmjpegutils-2.1-0 libmodplug1 libmount-dev libmpeg2encpp-2.1-0
+  libmplex2-2.1-0 libmysqlclient21 libnetcdf19 libnice10 libnsl-dev libodbc2
+  libodbcinst2 libogdi4.1 libopenal-data libopenal1 libopencore-amrnb0
+  libopencore-amrwb0 libopencv-calib3d-dev libopencv-calib3d4.5d
+  libopencv-core-dev libopencv-core4.5d libopencv-features2d-dev
+  libopencv-features2d4.5d libopencv-flann-dev libopencv-flann4.5d
+  libopencv-highgui-dev libopencv-highgui4.5d libopencv-imgcodecs-dev
+  libopencv-imgcodecs4.5d libopencv-imgproc-dev libopencv-imgproc4.5d
+  libopencv-ml-dev libopencv-ml4.5d libopencv-videoio-dev
+  libopencv-videoio4.5d libopenexr-dev libopenexr25 libopenh264-6 libopenni2-0
+  liborc-0.4-dev liborc-0.4-dev-bin libpciaccess-dev libpcre16-3 libpcre2-dev
+  libpcre2-posix3 libpcre3-dev libpcre32-3 libpcrecpp0v5 libpng-dev
+  libpocketsphinx3 libpq5 libproj22 libpthread-stubs0-dev libqhull-r8.0
+  libqrencode4 libquadmath0 libraw1394-dev librttopo1 librubberband2
+  libselinux1-dev libsepol-dev libserd-0-0 libsidplay1v5 libsocket++1
+  libsord-0-0 libsoundtouch1 libspandsp2 libspatialite7 libsphinxbase3
+  libsratom-0-0 libsrtp2-1 libstdc++-11-dev libsuperlu5 libswresample-dev
+  libswscale-dev libsz2 libtbb-dev libtbb12 libtbb2 libtbbmalloc2 libtiff-dev
+  libtiffxx5 libtirpc-dev libtsan0 libubsan1 libudev-dev libunwind-dev
+  liburiparser1 libv4l2rds0 libvidstab1.1 libvo-aacenc0 libvo-amrwbenc0
+  libwayland-bin libwayland-dev libwildmidi2 libx11-dev libx11-xcb-dev
+  libxau-dev libxcb1-dev libxdmcp-dev libxerces-c3.2 libzbar0 libzimg2
+  libzxingcore1 linux-libc-dev mysql-common proj-data python3-distutils
+  python3-lib2to3 rpcsvc-proto timgm6mb-soundfont unixodbc-common uuid-dev
+  v4l-utils x11proto-dev xorg-sgml-doctools xtrans-dev zlib1g-dev
+升级了 0 个软件包，新安装了 213 个软件包，要卸载 0 个软件包，有 4 个软件包未被升级。
+需要下载 148 MB 的归档。
+解压缩后会消耗 519 MB 的额外空间。
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/libcc1-0_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' libcc1-0_12.3.0-1ubuntu1~22.04.3_amd64.deb 48290 MD5Sum:29ebc57bea6e7f53a2c30ae630e5f5a1
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/libitm1_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' libitm1_12.3.0-1ubuntu1~22.04.3_amd64.deb 30160 MD5Sum:aac3a93f28aeb36b9fbd47b536428986
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/libasan6_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' libasan6_11.4.0-1ubuntu1~22.04.3_amd64.deb 2283168 MD5Sum:3231bb944a0047e590320ecae7bc120d
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/liblsan0_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' liblsan0_12.3.0-1ubuntu1~22.04.3_amd64.deb 1068998 MD5Sum:62eaa786e071deda871816f3e4ff1b63
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/libtsan0_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' libtsan0_11.4.0-1ubuntu1~22.04.3_amd64.deb 2259536 MD5Sum:b2fcec14d930a903b66966b38002e06d
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/libubsan1_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' libubsan1_12.3.0-1ubuntu1~22.04.3_amd64.deb 976076 MD5Sum:a448fbd04798e6b190bc5762458335b4
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/libquadmath0_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' libquadmath0_12.3.0-1ubuntu1~22.04.3_amd64.deb 153976 MD5Sum:81479a10a57088dc284c55cbe3a96515
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/libgcc-11-dev_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' libgcc-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb 2517422 MD5Sum:ff688865be08a86edc1b86686574380d
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/gcc-11_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' gcc-11_11.4.0-1ubuntu1~22.04.3_amd64.deb 20143406 MD5Sum:6e78a35cc6982fee8e92fe85cd3bafd2
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-defaults/gcc_11.2.0-1ubuntu1_amd64.deb' gcc_4%3a11.2.0-1ubuntu1_amd64.deb 5112 MD5Sum:5cc3273b99ad19d1e7029c7411873c6f
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc-dev-bin_2.35-0ubuntu3.18_amd64.deb' libc-dev-bin_2.35-0ubuntu3.18_amd64.deb 20300 MD5Sum:043d07a410160f22dfa462008696f95b
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/l/linux/linux-libc-dev_5.15.0-204.214_amd64.deb' linux-libc-dev_5.15.0-204.214_amd64.deb 1423300 MD5Sum:5a0f286a38179833d5d04ae8c5223db7
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libxcrypt/libcrypt-dev_4.4.27-1_amd64.deb' libcrypt-dev_1%3a4.4.27-1_amd64.deb 111682 MD5Sum:eccd44cb5f1fc684bd6e91b9aa8d8abb
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.2-0ubuntu6_amd64.deb' rpcsvc-proto_1.4.2-0ubuntu6_amd64.deb 68494 MD5Sum:5136bea13e8705cfd7da44d621e9a1e2
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libt/libtirpc/libtirpc-dev_1.3.2-2ubuntu0.1_amd64.deb' libtirpc-dev_1.3.2-2ubuntu0.1_amd64.deb 192156 MD5Sum:18636c4ecacf072e62939af827218e60
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libn/libnsl/libnsl-dev_1.3.0-2build2_amd64.deb' libnsl-dev_1.3.0-2build2_amd64.deb 71286 MD5Sum:bf379058877e9da94b4d531ad94ad684
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glibc/libc6-dev_2.35-0ubuntu3.18_amd64.deb' libc6-dev_2.35-0ubuntu3.18_amd64.deb 2100056 MD5Sum:4ebc162279be07b110f49cf0356c1735
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/libstdc%2b%2b-11-dev_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' libstdc++-11-dev_11.4.0-1ubuntu1~22.04.3_amd64.deb 2100928 MD5Sum:5be896faeadffce3360529676383ef02
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-11/g%2b%2b-11_11.4.0-1ubuntu1%7e22.04.3_amd64.deb' g++-11_11.4.0-1ubuntu1~22.04.3_amd64.deb 11424396 MD5Sum:101033c09134e0fe8b2e24c50c7e7b58
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-defaults/g%2b%2b_11.2.0-1ubuntu1_amd64.deb' g++_4%3a11.2.0-1ubuntu1_amd64.deb 1412 MD5Sum:127337edec010d07a97edc6e40d99fee
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gdal/gdal-data_3.4.1%2bdfsg-1build4_all.deb' gdal-data_3.4.1+dfsg-1build4_all.deb 215858 MD5Sum:d1950c4cf2470db59e372101e2936722
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gst-plugins-base1.0/gir1.2-gst-plugins-base-1.0_1.20.1-1ubuntu0.9_amd64.deb' gir1.2-gst-plugins-base-1.0_1.20.1-1ubuntu0.9_amd64.deb 109210 MD5Sum:8b37ff5ddb585f843e20c535b4d95e97
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libb/libbs2b/libbs2b0_3.1.0%2bdfsg-2.2build1_amd64.deb' libbs2b0_3.1.0+dfsg-2.2build1_amd64.deb 10164 MD5Sum:2e633001314a0df67a9d0b4a31064c64
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libd/libde265/libde265-0_1.0.8-1ubuntu0.3_amd64.deb' libde265-0_1.0.8-1ubuntu0.3_amd64.deb 289760 MD5Sum:01487aa84c469b7dbdbfd936fd1b73f3
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/flite/libflite1_2.2-3_amd64.deb' libflite1_2.2-3_amd64.deb 13676782 MD5Sum:85723b23cdc860386195f5bf83fa1444
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libi/libinstpatch/libinstpatch-1.0-2_1.1.6-1_amd64.deb' libinstpatch-1.0-2_1.1.6-1_amd64.deb 239860 MD5Sum:920c95fde93f8d0eb85dfa0552fef5bf
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3-5_all.deb' timgm6mb-soundfont_1.3-5_all.deb 5426680 MD5Sum:387ec84936b1559c4ceb95dfb09cb055
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/fluidsynth/libfluidsynth3_2.2.5-1_amd64.deb' libfluidsynth3_2.2.5-1_amd64.deb 245992 MD5Sum:7bf060be1028a4cafecdb7cfba0b17b9
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libf/libfreeaptx/libfreeaptx0_0.1.1-1_amd64.deb' libfreeaptx0_0.1.1-1_amd64.deb 12936 MD5Sum:0dbc35b426be98656a9842e22dcf333a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-plugins-bad1.0/libgstreamer-plugins-bad1.0-0_1.20.3-0ubuntu1.1_amd64.deb' libgstreamer-plugins-bad1.0-0_1.20.3-0ubuntu1.1_amd64.deb 489368 MD5Sum:75b1e6b581be4eed017371900e1cab31
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/i/ilmbase/libilmbase25_2.5.7-2_amd64.deb' libilmbase25_2.5.7-2_amd64.deb 175194 MD5Sum:057d2c09e17e3a2a99ff1e4ea85de779
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libl/libldac/libldacbt-enc2_2.0.2.3%2bgit20200429%2bed310a0-4_amd64.deb' libldacbt-enc2_2.0.2.3+git20200429+ed310a0-4_amd64.deb 24604 MD5Sum:21bdd90c0b4563e7f0504feb2f728942
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/serd/libserd-0-0_0.30.10-2_amd64.deb' libserd-0-0_0.30.10-2_amd64.deb 40768 MD5Sum:d2a44dc20c48a3a239186e660935422d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/sord/libsord-0-0_0.16.8-2_amd64.deb' libsord-0-0_0.16.8-2_amd64.deb 21184 MD5Sum:3a35c2546e4617d30223b301d60898d7
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/sratom/libsratom-0-0_0.6.8-1_amd64.deb' libsratom-0-0_0.6.8-1_amd64.deb 17008 MD5Sum:3d79c82ba0e27760dc709984f93bce72
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/l/lilv/liblilv-0-0_0.24.12-2_amd64.deb' liblilv-0-0_0.24.12-2_amd64.deb 42812 MD5Sum:d4356b7822084ee6a042c8d9f9750df9
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libl/libltc/libltc11_1.3.1-1_amd64.deb' libltc11_1.3.1-1_amd64.deb 12260 MD5Sum:32cb0a640787f7ae3fd17c230cd58379
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/m/mjpegtools/libmjpegutils-2.1-0_2.1.0%2bdebian-6build1_amd64.deb' libmjpegutils-2.1-0_1%3a2.1.0+debian-6build1_amd64.deb 24052 MD5Sum:80ddf0fe295e66124b0ca8ea6e7e55ce
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libm/libmodplug/libmodplug1_0.8.9.0-3_amd64.deb' libmodplug1_1%3a0.8.9.0-3_amd64.deb 152652 MD5Sum:628e8066c730bfcd298d464ed1f490a2
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/m/mjpegtools/libmpeg2encpp-2.1-0_2.1.0%2bdebian-6build1_amd64.deb' libmpeg2encpp-2.1-0_1%3a2.1.0+debian-6build1_amd64.deb 69360 MD5Sum:7fc3b29bdc92f3d42b07f95087d8bf5a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/m/mjpegtools/libmplex2-2.1-0_2.1.0%2bdebian-6build1_amd64.deb' libmplex2-2.1-0_1%3a2.1.0+debian-6build1_amd64.deb 44388 MD5Sum:d1e3536b00828d6d8c5f69ab8285579b
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gupnp-igd/libgupnp-igd-1.0-4_1.2.0-1build1_amd64.deb' libgupnp-igd-1.0-4_1.2.0-1build1_amd64.deb 16796 MD5Sum:0e1dfdb1248b9600644e25d03456b821
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libn/libnice/libnice10_0.1.18-2_amd64.deb' libnice10_0.1.18-2_amd64.deb 155770 MD5Sum:def012fbe5b88018daae88b3587555e6
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openal-soft/libopenal-data_1.19.1-2build3_all.deb' libopenal-data_1%3a1.19.1-2build3_all.deb 163962 MD5Sum:326696a7b41c605391304f5c9eb3a07a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openal-soft/libopenal1_1.19.1-2build3_amd64.deb' libopenal1_1%3a1.19.1-2build3_amd64.deb 534604 MD5Sum:4d2be0e23a3d548b6facb0223fb93944
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openexr/libopenexr25_2.5.7-1_amd64.deb' libopenexr25_2.5.7-1_amd64.deb 780282 MD5Sum:02e7e236aab06be6fb800bc2a6557aae
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openh264/libopenh264-6_2.2.0%2bdfsg-2_amd64.deb' libopenh264-6_2.2.0+dfsg-2_amd64.deb 406866 MD5Sum:123d89f59911ca10d0ff7d57f3725c11
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openni2/libopenni2-0_2.2.0.33%2bdfsg-15_amd64.deb' libopenni2-0_2.2.0.33+dfsg-15_amd64.deb 389000 MD5Sum:2a90dd11e75e32937509ff5d1e3dc067
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/q/qrencode/libqrencode4_4.1.1-1_amd64.deb' libqrencode4_4.1.1-1_amd64.deb 23976 MD5Sum:08a29b176e7536f17e794c56f29c7697
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/soundtouch/libsoundtouch1_2.3.1%2bds1-1_amd64.deb' libsoundtouch1_2.3.1+ds1-1_amd64.deb 38348 MD5Sum:d925f027cf0200522f8792e580d639de
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/spandsp/libspandsp2_0.0.6%2bdfsg-2_amd64.deb' libspandsp2_0.0.6+dfsg-2_amd64.deb 272172 MD5Sum:01bf5ff08b5506ee6f97312093879651
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libs/libsrtp2/libsrtp2-1_2.4.2-2_amd64.deb' libsrtp2-1_2.4.2-2_amd64.deb 40690 MD5Sum:5d030e12dfbded127e1648b503a54300
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/v/vo-aacenc/libvo-aacenc0_0.1.3-2_amd64.deb' libvo-aacenc0_0.1.3-2_amd64.deb 69356 MD5Sum:f6156327ce052f7d73fa8e43d99572dc
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/v/vo-amrwbenc/libvo-amrwbenc0_0.1.3-2_amd64.deb' libvo-amrwbenc0_0.1.3-2_amd64.deb 68216 MD5Sum:df3cb8ac89ab48307f0d7c22b32a4d44
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/w/wildmidi/libwildmidi2_0.4.3-1_amd64.deb' libwildmidi2_0.4.3-1_amd64.deb 59940 MD5Sum:e48ea3f9ccb543ef13225eb1fe3aed96
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/z/zbar/libzbar0_0.23.92-4build2_amd64.deb' libzbar0_0.23.92-4build2_amd64.deb 121094 MD5Sum:08919708c967cc796c2f74732ae65521
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/z/zxing-cpp/libzxingcore1_1.2.0-1_amd64.deb' libzxingcore1_1.2.0-1_amd64.deb 619376 MD5Sum:5cb7db4f6157bb205f707e0e53641e62
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-plugins-bad1.0/gstreamer1.0-plugins-bad_1.20.3-0ubuntu1.1_amd64.deb' gstreamer1.0-plugins-bad_1.20.3-0ubuntu1.1_amd64.deb 2601878 MD5Sum:d75138e9d77f8b74dc9f04d7b1acd6e5
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-rtsp-server1.0/libgstrtspserver-1.0-0_1.20.1-1_amd64.deb' libgstrtspserver-1.0-0_1.20.1-1_amd64.deb 159128 MD5Sum:4cdc8a0baab6cb4c9a8687214fac0f8e
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-rtsp-server1.0/gir1.2-gst-rtsp-server-1.0_1.20.1-1_amd64.deb' gir1.2-gst-rtsp-server-1.0_1.20.1-1_amd64.deb 17768 MD5Sum:092252a9e789994e1a178a4655c258de
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libgudev/gir1.2-gudev-1.0_237-2build1_amd64.deb' gir1.2-gudev-1.0_1%3a237-2build1_amd64.deb 3792 MD5Sum:c75766164e0090554449f289b45806ea
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/l/lapack/libblas3_3.10.0-2ubuntu1_amd64.deb' libblas3_3.10.0-2ubuntu1_amd64.deb 228490 MD5Sum:dd9d28f93d15595051226088417f9a1c
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gcc-12/libgfortran5_12.3.0-1ubuntu1%7e22.04.3_amd64.deb' libgfortran5_12.3.0-1ubuntu1~22.04.3_amd64.deb 878662 MD5Sum:86d877de0f7aa019abefcf3b97cf6fb5
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/l/lapack/liblapack3_3.10.0-2ubuntu1_amd64.deb' liblapack3_3.10.0-2ubuntu1_amd64.deb 2504470 MD5Sum:11d221b24455e38c3a712e14444fb852
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/sphinxbase/libsphinxbase3_0.8%2b5prealpha%2b1-13build1_amd64.deb' libsphinxbase3_0.8+5prealpha+1-13build1_amd64.deb 126398 MD5Sum:ce8984df6cf27c68d0b99427d3612d31
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/p/pocketsphinx/libpocketsphinx3_0.8.0%2breal5prealpha%2b1-14ubuntu1_amd64.deb' libpocketsphinx3_0.8.0+real5prealpha+1-14ubuntu1_amd64.deb 132264 MD5Sum:63585dd8014983304799f8a539ed212d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/r/rubberband/librubberband2_2.0.0-2_amd64.deb' librubberband2_2.0.0-2_amd64.deb 89976 MD5Sum:c9b4628a1b6ecaf1aa1c2ef750485d9e
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libv/libvidstab/libvidstab1.1_1.1.0-2_amd64.deb' libvidstab1.1_1.1.0-2_amd64.deb 35040 MD5Sum:33aab5f9d7d29033c6133ba30af49596
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/z/zimg/libzimg2_3.0.3%2bds1-1_amd64.deb' libzimg2_3.0.3+ds1-1_amd64.deb 241140 MD5Sum:d18533c3a4ffa65401d630fe2a199894
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libavfilter7_4.4.2-0ubuntu0.22.04.1_amd64.deb' libavfilter7_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 1495698 MD5Sum:2a25147080bd9f96ffc6e24ce278846c
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-libav1.0/gstreamer1.0-libav_1.20.3-0ubuntu1_amd64.deb' gstreamer1.0-libav_1.20.3-0ubuntu1_amd64.deb 102738 MD5Sum:ab3a6fdbeb9f5549d3a733be023a99a4
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencore-amr/libopencore-amrnb0_0.1.5-1_amd64.deb' libopencore-amrnb0_0.1.5-1_amd64.deb 94816 MD5Sum:9fd4e2ecb8c91db9490d40f99b4c7f66
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencore-amr/libopencore-amrwb0_0.1.5-1_amd64.deb' libopencore-amrwb0_0.1.5-1_amd64.deb 49148 MD5Sum:44a2e7849b4655b396b222cdfd6bfd16
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libs/libsidplay/libsidplay1v5_1.36.60-1_amd64.deb' libsidplay1v5_1.36.60-1_amd64.deb 62516 MD5Sum:0c0c11b88ae29ae38fb31880b93cd91d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-plugins-ugly1.0/gstreamer1.0-plugins-ugly_1.20.1-1_amd64.deb' gstreamer1.0-plugins-ugly_1.20.1-1_amd64.deb 224706 MD5Sum:e5806c829afad2ac32abcc70a43eddf6
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/liba/libaec/libaec0_1.0.6-1_amd64.deb' libaec0_1.0.6-1_amd64.deb 20132 MD5Sum:84488cb4b8a4ddf723af644b2b9130e2
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/a/arpack/libarpack2_3.8.0-1_amd64.deb' libarpack2_3.8.0-1_amd64.deb 92420 MD5Sum:731d4f6126b19410e456c9fadf067c05
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/superlu/libsuperlu5_5.3.0%2bdfsg1-2_amd64.deb' libsuperlu5_5.3.0+dfsg1-2_amd64.deb 182582 MD5Sum:bb0c490afcebd4911d3ad50c7acd17db
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/a/armadillo/libarmadillo10_10.8.2%2bdfsg-1_amd64.deb' libarmadillo10_1%3a10.8.2+dfsg-1_amd64.deb 104552 MD5Sum:ed0e7bcffdb42fc5a51b06ce15476002
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libavutil-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb' libavutil-dev_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 427308 MD5Sum:f66452aad16ffd159475ef881f137cce
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libswresample-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb' libswresample-dev_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 78020 MD5Sum:f46952b61767916f401e0ad126e70365
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libavcodec-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb' libavcodec-dev_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 6221156 MD5Sum:14d0315038beeed083945299e689285c
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libavformat-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb' libavformat-dev_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 1347122 MD5Sum:e89a26002f44ace20837e7b39d6f901c
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/c/c-blosc/libblosc1_1.21.1%2bds2-2_amd64.deb' libblosc1_1.21.1+ds2-2_amd64.deb 35776 MD5Sum:e1fc6b76ede698306ab7791e429bc002
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/c/cfitsio/libcfitsio9_4.0.0-1_amd64.deb' libcfitsio9_4.0.0-1_amd64.deb 518946 MD5Sum:9617683c078a44db0b6c1186c41aabd0
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/c/charls/libcharls2_2.3.4-1_amd64.deb' libcharls2_2.3.4-1_amd64.deb 87034 MD5Sum:468e35e8ff848e3d9d595f59945f045f
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libr/libraw1394/libraw1394-dev_2.1.2-2build2_amd64.deb' libraw1394-dev_2.1.2-2build2_amd64.deb 39108 MD5Sum:b816fe5fe6d856df24f1b20a0577e90f
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libd/libdc1394/libdc1394-dev_2.2.6-4_amd64.deb' libdc1394-dev_2.2.6-4_amd64.deb 116306 MD5Sum:50dedfbe4730f80b61cfdcbf7b63f4f1
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libd/libdeflate/libdeflate-dev_1.10-2_amd64.deb' libdeflate-dev_1.10-2_amd64.deb 59210 MD5Sum:c0b205adc1de783f328f10e3e4e04a91
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libp/libpciaccess/libpciaccess-dev_0.16-3_amd64.deb' libpciaccess-dev_0.16-3_amd64.deb 21904 MD5Sum:05b5065df88dfd67b38f6cba5dc8fdd4
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libd/libdrm/libdrm-dev_2.4.113-2%7eubuntu0.22.04.1_amd64.deb' libdrm-dev_2.4.113-2~ubuntu0.22.04.1_amd64.deb 292328 MD5Sum:c07a39182f4bc4cb233bf65b0ad31634
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/z/zlib/zlib1g-dev_1.2.11.dfsg-2ubuntu9.2_amd64.deb' zlib1g-dev_1%3a1.2.11.dfsg-2ubuntu9.2_amd64.deb 164060 MD5Sum:478e06cf530a26eda164d3902978045a
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/e/elfutils/libelf-dev_0.186-1ubuntu0.2_amd64.deb' libelf-dev_0.186-1ubuntu0.2_amd64.deb 64358 MD5Sum:5a4f42ccb48986d9e59383df102447c3
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/x/xz-utils/liblzma-dev_5.2.5-2ubuntu1.2_amd64.deb' liblzma-dev_5.2.5-2ubuntu1.2_amd64.deb 158694 MD5Sum:b02f46dd298208f97dc325af876a44a8
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/e/elfutils/libdw-dev_0.186-1ubuntu0.2_amd64.deb' libdw-dev_0.186-1ubuntu0.2_amd64.deb 326844 MD5Sum:9c810a27ac9ace8ffc438cabc3b648d9
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/x/xorg-sgml-doctools/xorg-sgml-doctools_1.11-1.1_all.deb' xorg-sgml-doctools_1%3a1.11-1.1_all.deb 10936 MD5Sum:cd9ce4694a205d3d61711d88a256e3aa
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/x/xorgproto/x11proto-dev_2021.5-1_all.deb' x11proto-dev_2021.5-1_all.deb 604434 MD5Sum:c95ec431d446ae12645f4d7eaf9e70be
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libxau/libxau-dev_1.0.9-1build5_amd64.deb' libxau-dev_1%3a1.0.9-1build5_amd64.deb 9724 MD5Sum:0d63d9d31bfa02d1a2bf9fa6db2c0c84
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libxdmcp/libxdmcp-dev_1.1.3-0ubuntu5_amd64.deb' libxdmcp-dev_1%3a1.1.3-0ubuntu5_amd64.deb 26506 MD5Sum:43acf78facb4427170071f446e0c89b3
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/x/xtrans/xtrans-dev_1.4.0-1_all.deb' xtrans-dev_1.4.0-1_all.deb 68900 MD5Sum:5411362f7caeccc1185750f3a1a508ee
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libp/libpthread-stubs/libpthread-stubs0-dev_0.4-1build2_amd64.deb' libpthread-stubs0-dev_0.4-1build2_amd64.deb 5516 MD5Sum:55cf1c1b500b4c86f1db0e10932871e5
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libxcb/libxcb1-dev_1.14-3ubuntu3_amd64.deb' libxcb1-dev_1.14-3ubuntu3_amd64.deb 86470 MD5Sum:ac93b7473564c8289fe804292195e658
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libx11/libx11-dev_1.7.5-1ubuntu0.4_amd64.deb' libx11-dev_2%3a1.7.5-1ubuntu0.4_amd64.deb 744588 MD5Sum:f1a14dea90ce8b05106a17eb5ff4159c
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libglvnd/libglx-dev_1.4.0-1_amd64.deb' libglx-dev_1.4.0-1_amd64.deb 14126 MD5Sum:21da17f90e63e91dcff583ce89bb8970
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libglvnd/libgl-dev_1.4.0-1_amd64.deb' libgl-dev_1.4.0-1_amd64.deb 101498 MD5Sum:46dc02d88053034f883a24d3f390d571
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libglvnd/libegl-dev_1.4.0-1_amd64.deb' libegl-dev_1.4.0-1_amd64.deb 17962 MD5Sum:aa8a8613f2ccb4557f9601a9b05b2930
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libe/libexif/libexif-dev_0.6.24-1ubuntu0.22.04.1_amd64.deb' libexif-dev_0.6.24-1ubuntu0.22.04.1_amd64.deb 112824 MD5Sum:e9b422aeba9415186593bdc4f0b0cc70
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/fyba/libfyba0_4.1.1-7_amd64.deb' libfyba0_4.1.1-7_amd64.deb 112588 MD5Sum:bdc6a82405be24b5a7656466aaeb11a0
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/m/mesa/libgbm-dev_23.2.1-1ubuntu3.1%7e22.04.4_amd64.deb' libgbm-dev_23.2.1-1ubuntu3.1~22.04.4_amd64.deb 9544 MD5Sum:8752269f58e600e93da1317c0c44848a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/freexl/libfreexl1_1.0.6-1_amd64.deb' libfreexl1_1.0.6-1_amd64.deb 33504 MD5Sum:ed16672f02fc222d3134fa97b590bc21
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/geos/libgeos3.10.2_3.10.2-1_amd64.deb' libgeos3.10.2_3.10.2-1_amd64.deb 713454 MD5Sum:53ee54c9b01f112b07646c8419b4e202
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/geos/libgeos-c1v5_3.10.2-1_amd64.deb' libgeos-c1v5_3.10.2-1_amd64.deb 82474 MD5Sum:2a26ebbd5dd4c821784cfb5f496b42c9
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/p/proj/proj-data_8.2.1-1_all.deb' proj-data_8.2.1-1_all.deb 10013390 MD5Sum:289fc2e562106535b73c040c973d488a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/p/proj/libproj22_8.2.1-1_amd64.deb' libproj22_8.2.1-1_amd64.deb 1256660 MD5Sum:4d5c3daf0ac91347dabc43d6cbbda556
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libg/libgeotiff/libgeotiff5_1.7.0-2build1_amd64.deb' libgeotiff5_1.7.0-2build1_amd64.deb 67058 MD5Sum:577b045926a12f9a63370e04fd0c5441
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libh/libhdf4/libhdf4-0-alt_4.2.15-4_amd64.deb' libhdf4-0-alt_4.2.15-4_amd64.deb 290422 MD5Sum:e091d8e32114aaf91076e8415b840b00
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/liba/libaec/libsz2_1.0.6-1_amd64.deb' libsz2_1.0.6-1_amd64.deb 5354 MD5Sum:b4188a33b3527ffd16d238b03810711a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/h/hdf5/libhdf5-103-1_1.10.7%2brepack-4ubuntu2_amd64.deb' libhdf5-103-1_1.10.7+repack-4ubuntu2_amd64.deb 1294662 MD5Sum:d7e9b237d1ed673bde5175fdbaaf6879
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libh/libheif/libheif1_1.12.0-2build1_amd64.deb' libheif1_1.12.0-2build1_amd64.deb 195558 MD5Sum:e1b0f9998a7c15a87718e75df2e377a9
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/m/minizip/libminizip1_1.1-8build1_amd64.deb' libminizip1_1.1-8build1_amd64.deb 20208 MD5Sum:8d2a88bc4733d596335a5f409f0a222d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/u/uriparser/liburiparser1_0.9.6%2bdfsg-1_amd64.deb' liburiparser1_0.9.6+dfsg-1_amd64.deb 36396 MD5Sum:5d2418093b3d71adb6033c4414b90036
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libk/libkml/libkmlbase1_1.3.0-9_amd64.deb' libkmlbase1_1.3.0-9_amd64.deb 45028 MD5Sum:06480f6c58e7fcd399124573342ee047
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libk/libkml/libkmldom1_1.3.0-9_amd64.deb' libkmldom1_1.3.0-9_amd64.deb 150256 MD5Sum:e95c7caa41f728aaed1dbe9639389c12
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libk/libkml/libkmlengine1_1.3.0-9_amd64.deb' libkmlengine1_1.3.0-9_amd64.deb 71664 MD5Sum:701823075dee5bc027dd148407f503f0
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/m/mysql-defaults/mysql-common_5.8%2b1.0.8_all.deb' mysql-common_5.8+1.0.8_all.deb 7212 MD5Sum:9844a102d264bb4f2457cc2eee5779d6
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/m/mysql-8.0/libmysqlclient21_8.0.46-0ubuntu0.22.04.5_amd64.deb' libmysqlclient21_8.0.46-0ubuntu0.22.04.5_amd64.deb 1336014 MD5Sum:dac17ab75e7c38187099a68a1a6dd32d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/h/hdf5/libhdf5-hl-100_1.10.7%2brepack-4ubuntu2_amd64.deb' libhdf5-hl-100_1.10.7+repack-4ubuntu2_amd64.deb 59110 MD5Sum:541428aaa04183910997d202fea541d8
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/n/netcdf/libnetcdf19_4.8.1-1_amd64.deb' libnetcdf19_1%3a4.8.1-1_amd64.deb 455580 MD5Sum:ffbaa90bbe66d8632841ff64a9bd3815
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/unixodbc/libodbc2_2.3.9-5ubuntu0.1_amd64.deb' libodbc2_2.3.9-5ubuntu0.1_amd64.deb 158940 MD5Sum:9a1f67e623798dcb0bebe96e95e106dd
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/unixodbc/unixodbc-common_2.3.9-5ubuntu0.1_all.deb' unixodbc-common_2.3.9-5ubuntu0.1_all.deb 9256 MD5Sum:3b79f9c30e652f218ddd147db54f4bc8
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/unixodbc/libodbcinst2_2.3.9-5ubuntu0.1_amd64.deb' libodbcinst2_2.3.9-5ubuntu0.1_amd64.deb 31858 MD5Sum:4c85cc26b22a7b5cd8a0685212a7009b
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/ogdi-dfsg/libogdi4.1_4.1.0%2bds-5_amd64.deb' libogdi4.1_4.1.0+ds-5_amd64.deb 196844 MD5Sum:d8d3d880c735526ac326d399eeb6eb7c
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/postgresql-14/libpq5_14.24-0ubuntu0.22.04.1_amd64.deb' libpq5_14.24-0ubuntu0.22.04.1_amd64.deb 157116 MD5Sum:08c655c91fcdea7b4b094446692da4e3
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/q/qhull/libqhull-r8.0_2020.2-4_amd64.deb' libqhull-r8.0_2020.2-4_amd64.deb 195634 MD5Sum:a7fefb692911593ca4a97599c064c082
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/libr/librttopo/librttopo1_1.1.0-2_amd64.deb' librttopo1_1.1.0-2_amd64.deb 178152 MD5Sum:b81ae4f2429fd03faf0e5daf325c165a
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/spatialite/libspatialite7_5.0.1-2build2_amd64.deb' libspatialite7_5.0.1-2build2_amd64.deb 2092326 MD5Sum:be93b47f22e8fc3f26f6d24ce2419a2d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/x/xerces-c/libxerces-c3.2_3.2.3%2bdebian-3ubuntu0.1_amd64.deb' libxerces-c3.2_3.2.3+debian-3ubuntu0.1_amd64.deb 928762 MD5Sum:3980156b7aa90264ab1620b25f391748
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gdal/libgdal30_3.4.1%2bdfsg-1build4_amd64.deb' libgdal30_3.4.1+dfsg-1build4_amd64.deb 7642042 MD5Sum:08fddba90437d8750af22654d5078b1c
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/s/socket%2b%2b/libsocket%2b%2b1_1.12.13%2bgit20131030.5d039ba-1_amd64.deb' libsocket++1_1.12.13+git20131030.5d039ba-1_amd64.deb 84330 MD5Sum:5ca3c31955fada508c67f8936399e8dd
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gdcm/libgdcm3.0_3.0.10-1build2_amd64.deb' libgdcm3.0_3.0.10-1build2_amd64.deb 1830234 MD5Sum:032ba2a3dd0d0bf9aa35fa430b1489a6
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gdcm/libgdcm-dev_3.0.10-1build2_amd64.deb' libgdcm-dev_3.0.10-1build2_amd64.deb 266076 MD5Sum:c275764010ed863a6f510b2336bca607
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libglvnd/libgles1_1.4.0-1_amd64.deb' libgles1_1.4.0-1_amd64.deb 11522 MD5Sum:105d0ee7e100f52817bd516f314c4a76
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libglvnd/libgles-dev_1.4.0-1_amd64.deb' libgles-dev_1.4.0-1_amd64.deb 49434 MD5Sum:d9ac115ca222dfded55edca3c263ce4b
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libf/libffi/libffi-dev_3.4.2-4_amd64.deb' libffi-dev_3.4.2-4_amd64.deb 63712 MD5Sum:6986db19c4b087028dc1b0b999dde722
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/python3-stdlib-extensions/python3-lib2to3_3.10.8-1%7e22.04_all.deb' python3-lib2to3_3.10.8-1~22.04_all.deb 77598 MD5Sum:4a0d4706d957d5786ea4393a443581a7
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/python3-stdlib-extensions/python3-distutils_3.10.8-1%7e22.04_all.deb' python3-distutils_3.10.8-1~22.04_all.deb 138862 MD5Sum:4ebfd8463dd0ff944abe9f2b1abf9985
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glib2.0/libglib2.0-dev-bin_2.72.4-0ubuntu2.11_amd64.deb' libglib2.0-dev-bin_2.72.4-0ubuntu2.11_amd64.deb 116550 MD5Sum:b3fb3b7bf46d5c758bbf6e66fca7c82d
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/util-linux/uuid-dev_2.37.2-4ubuntu3.6_amd64.deb' uuid-dev_2.37.2-4ubuntu3.6_amd64.deb 33094 MD5Sum:e2db18e0238ac4fca3064beb37e5f9f1
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/util-linux/libblkid-dev_2.37.2-4ubuntu3.6_amd64.deb' libblkid-dev_2.37.2-4ubuntu3.6_amd64.deb 185590 MD5Sum:511f77389b640a19e28ce43e6c85740d
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libs/libsepol/libsepol-dev_3.3-1build1_amd64.deb' libsepol-dev_3.3-1build1_amd64.deb 378462 MD5Sum:824d0acf790286fd6da646b5fcc9285f
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre2/libpcre2-posix3_10.39-3ubuntu0.2_amd64.deb' libpcre2-posix3_10.39-3ubuntu0.2_amd64.deb 6134 MD5Sum:5feb8b3f035bbab98ac00ad30477a0b8
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre2/libpcre2-dev_10.39-3ubuntu0.2_amd64.deb' libpcre2-dev_10.39-3ubuntu0.2_amd64.deb 730502 MD5Sum:d83f8083e722e07c2f05407232000a19
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libs/libselinux/libselinux1-dev_3.3-1build2_amd64.deb' libselinux1-dev_3.3-1build2_amd64.deb 157890 MD5Sum:b5b929f1e7242a6391ce97e8b7510695
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/u/util-linux/libmount-dev_2.37.2-4ubuntu3.6_amd64.deb' libmount-dev_2.37.2-4ubuntu3.6_amd64.deb 14556 MD5Sum:f69a9bf40cd7988284cedef172a3fa8e
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre3/libpcre16-3_8.39-13ubuntu0.22.04.1_amd64.deb' libpcre16-3_2%3a8.39-13ubuntu0.22.04.1_amd64.deb 164242 MD5Sum:78af15c874c4df34b435b302a63c8047
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre3/libpcre32-3_8.39-13ubuntu0.22.04.1_amd64.deb' libpcre32-3_2%3a8.39-13ubuntu0.22.04.1_amd64.deb 154808 MD5Sum:53b1f2a12397ad1280d6537aebf0a130
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre3/libpcrecpp0v5_8.39-13ubuntu0.22.04.1_amd64.deb' libpcrecpp0v5_2%3a8.39-13ubuntu0.22.04.1_amd64.deb 16482 MD5Sum:dc54ec3839cc16ae4b7dd26ba7f0c9d9
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/p/pcre3/libpcre3-dev_8.39-13ubuntu0.22.04.1_amd64.deb' libpcre3-dev_2%3a8.39-13ubuntu0.22.04.1_amd64.deb 578728 MD5Sum:bec9174306d2ab9e39bef63e81c8f11e
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/glib2.0/libglib2.0-dev_2.72.4-0ubuntu2.11_amd64.deb' libglib2.0-dev_2.72.4-0ubuntu2.11_amd64.deb 1745024 MD5Sum:bec8b24f0ebee7f5ccdbdc6bbb1673da
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libgphoto2/libgphoto2-dev_2.5.27-1ubuntu0.2_amd64.deb' libgphoto2-dev_2.5.27-1ubuntu0.2_amd64.deb 34340 MD5Sum:a0719019c9f4d512ea04ad83334d4401
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libu/libunwind/libunwind-dev_1.3.2-2build2.1_amd64.deb' libunwind-dev_1.3.2-2build2.1_amd64.deb 1882960 MD5Sum:d02d94b74a58b00f58dfa8571f52593e
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gstreamer1.0/libgstreamer1.0-dev_1.20.3-0ubuntu1.2_amd64.deb' libgstreamer1.0-dev_1.20.3-0ubuntu1.2_amd64.deb 510430 MD5Sum:4e8d0ea4365982bca417393eec1890e3
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/o/orc/liborc-0.4-dev-bin_0.4.32-2ubuntu0.1_amd64.deb' liborc-0.4-dev-bin_1%3a0.4.32-2ubuntu0.1_amd64.deb 232254 MD5Sum:d36e4a8a8085d982bc3d877883d8a5e5
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/o/orc/liborc-0.4-dev_0.4.32-2ubuntu0.1_amd64.deb' liborc-0.4-dev_1%3a0.4.32-2ubuntu0.1_amd64.deb 212026 MD5Sum:2c9e60c5c067886db34ef9f0ab2100de
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libx/libx11/libx11-xcb-dev_1.7.5-1ubuntu0.4_amd64.deb' libx11-xcb-dev_2%3a1.7.5-1ubuntu0.4_amd64.deb 10090 MD5Sum:ceb2bd0fb8f5152917e7f15d6dc19130
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/w/wayland/libwayland-bin_1.20.0-1ubuntu0.1_amd64.deb' libwayland-bin_1.20.0-1ubuntu0.1_amd64.deb 20438 MD5Sum:1038f6680f38607f59425b576dd5c1c4
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/w/wayland/libwayland-dev_1.20.0-1ubuntu0.1_amd64.deb' libwayland-dev_1.20.0-1ubuntu0.1_amd64.deb 69500 MD5Sum:1d800362395dfebb25e811cada9cca3c
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/s/systemd/libudev-dev_249.11-0ubuntu3.23_amd64.deb' libudev-dev_249.11-0ubuntu3.23_amd64.deb 20690 MD5Sum:8f7f361be813271d8432efa309f27e6a
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libg/libgudev/libgudev-1.0-dev_237-2build1_amd64.deb' libgudev-1.0-dev_1%3a237-2build1_amd64.deb 27148 MD5Sum:72195f8118c443c407612a194ecf729f
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/g/gst-plugins-base1.0/libgstreamer-plugins-base1.0-dev_1.20.1-1ubuntu0.9_amd64.deb' libgstreamer-plugins-base1.0-dev_1.20.1-1ubuntu0.9_amd64.deb 433402 MD5Sum:c9c475298f7becb5fd37540010be32fd
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/g/gst-rtsp-server1.0/libgstrtspserver-1.0-dev_1.20.1-1_amd64.deb' libgstrtspserver-1.0-dev_1.20.1-1_amd64.deb 65798 MD5Sum:50b70eed751a2025d3848d4b50d1fb7d
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/i/ilmbase/libilmbase-dev_2.5.7-2_amd64.deb' libilmbase-dev_2.5.7-2_amd64.deb 78406 MD5Sum:df074192ef2bcf434e9c971cf0d51d82
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg-turbo/libjpeg-turbo8-dev_2.1.2-0ubuntu1_amd64.deb' libjpeg-turbo8-dev_2.1.2-0ubuntu1_amd64.deb 256872 MD5Sum:a567eb67578332cf2ec9ed56e5b0e286
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg8-empty/libjpeg8-dev_8c-2ubuntu10_amd64.deb' libjpeg8-dev_8c-2ubuntu10_amd64.deb 1476 MD5Sum:1468cc2f926e9c242e4f9d2ecb7d4faf
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libj/libjpeg8-empty/libjpeg-dev_8c-2ubuntu10_amd64.deb' libjpeg-dev_8c-2ubuntu10_amd64.deb 1472 MD5Sum:3a532731a85f062e235b71d3bae986cc
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libj/libjsoncpp/libjsoncpp25_1.9.5-3_amd64.deb' libjsoncpp25_1.9.5-3_amd64.deb 79966 MD5Sum:9ab89131a050fa256f92238881cc8d77
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/onetbb/libtbbmalloc2_2021.5.0-7ubuntu2_amd64.deb' libtbbmalloc2_2021.5.0-7ubuntu2_amd64.deb 49622 MD5Sum:82af4359c2e4a5703039542adab82459
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/t/tbb/libtbb2_2020.3-1ubuntu3_amd64.deb' libtbb2_2020.3-1ubuntu3_amd64.deb 101164 MD5Sum:b63c20ed8b15a40e986dc9baa5ad11ae
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-core4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-core4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 1165916 MD5Sum:80ca7e9139bb8bec6fd034da46391b8e
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-flann4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-flann4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 134074 MD5Sum:ac6f2a496332312ea4d7571883dc3e18
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-imgproc4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-imgproc4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 1394678 MD5Sum:3690b8be92a5ddd0fa59ecd0d6e2e211
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-features2d4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-features2d4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 275358 MD5Sum:a088615051fa13f6d27790c6e3eafcdf
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-calib3d4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-calib3d4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 705936 MD5Sum:f3ae9988ea139b12b9ed8e85b335967b
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/onetbb/libtbb12_2021.5.0-7ubuntu2_amd64.deb' libtbb12_2021.5.0-7ubuntu2_amd64.deb 84772 MD5Sum:5b7a4697f97706df645a2d6d229d4304
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/onetbb/libtbb-dev_2021.5.0-7ubuntu2_amd64.deb' libtbb-dev_2021.5.0-7ubuntu2_amd64.deb 190718 MD5Sum:9dab1d206745cab587e8648a03f05cf3
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-core-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-core-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 1977662 MD5Sum:2ad2415727af812133a435e983086696
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-flann-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-flann-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 209546 MD5Sum:1a0ff94badaa4d54b4a7d4a9aaa9eeb9
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-imgcodecs4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-imgcodecs4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 129582 MD5Sum:8200dc32a7352d4adcb4038e6f1eed66
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-highgui4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-highgui4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 78770 MD5Sum:beb46c4e821a5eb3991e2ece87d6f25e
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-imgproc-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-imgproc-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 1854150 MD5Sum:afdfee3ee2f303e8ae35f3e854e56333
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-imgcodecs-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-imgcodecs-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 200276 MD5Sum:4c474a152953766dd47ad02a820d0948
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-videoio4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-videoio4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 195124 MD5Sum:50f4b2e6107940c68a911b6ea28b4b3c
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-videoio-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-videoio-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 314996 MD5Sum:577e4395e7701af8881324415f520b7e
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/openexr/libopenexr-dev_2.5.7-1_amd64.deb' libopenexr-dev_2.5.7-1_amd64.deb 73274 MD5Sum:94faf3626b2123ee2c0d59926dc8b85f
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libp/libpng1.6/libpng-dev_1.6.37-3ubuntu0.7_amd64.deb' libpng-dev_1.6.37-3ubuntu0.7_amd64.deb 193094 MD5Sum:17a9445daab344eba2ef697c14c5bbd6
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/f/ffmpeg/libswscale-dev_4.4.2-0ubuntu0.22.04.1_amd64.deb' libswscale-dev_7%3a4.4.2-0ubuntu0.22.04.1_amd64.deb 205556 MD5Sum:472039eb305f942f843ab2244874ad38
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/j/jbigkit/libjbig-dev_2.1-3.1ubuntu0.22.04.1_amd64.deb' libjbig-dev_2.1-3.1ubuntu0.22.04.1_amd64.deb 27380 MD5Sum:d06259ca89a6a3b867dfc6f25cf611f0
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/t/tiff/libtiffxx5_4.3.0-6ubuntu0.14_amd64.deb' libtiffxx5_4.3.0-6ubuntu0.14_amd64.deb 5736 MD5Sum:7d127191b5facc6c144ffc10045b4544
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/t/tiff/libtiff-dev_4.3.0-6ubuntu0.14_amd64.deb' libtiff-dev_4.3.0-6ubuntu0.14_amd64.deb 315850 MD5Sum:5725d51b90713bb451bc1df01a6a2242
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-highgui-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-highgui-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 131546 MD5Sum:0ec4906533f617932ae0be75a72bcd20
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-ml4.5d_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-ml4.5d_4.5.4+dfsg-9ubuntu4_amd64.deb 205716 MD5Sum:574437e074674a8e8a25c0d321abf2a1
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-ml-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-ml-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 297580 MD5Sum:28b872bf6c1eadea3324ffced2a9c0cd
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-features2d-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-features2d-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 371654 MD5Sum:debf7a0d7a5718501d9887dbacb4b2f2
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/o/opencv/libopencv-calib3d-dev_4.5.4%2bdfsg-9ubuntu4_amd64.deb' libopencv-calib3d-dev_4.5.4+dfsg-9ubuntu4_amd64.deb 1046282 MD5Sum:b070e1fd33dc21146813427e63a35915
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/v/v4l-utils/libv4l2rds0_1.22.1-2build1_amd64.deb' libv4l2rds0_1.22.1-2build1_amd64.deb 17510 MD5Sum:a8d459873f89ca574995555b0da052d6
+'http://cn.archive.ubuntu.com/ubuntu/pool/universe/v/v4l-utils/v4l-utils_1.22.1-2build1_amd64.deb' v4l-utils_1.22.1-2build1_amd64.deb 677888 MD5Sum:22f043ec8f73ea714fd5f9efa7abe05a
+'http://cn.archive.ubuntu.com/ubuntu/pool/main/libj/libjsoncpp/libjsoncpp-dev_1.9.5-3_amd64.deb' libjsoncpp-dev_1.9.5-3_amd64.deb 22906 MD5Sum:4d63a105c9d009a8b8d06a958150bbdd
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/binutils-common_2.38-4ubuntu2.14_amd64.deb' binutils-common_2.38-4ubuntu2.14_amd64.deb 223142 MD5Sum:c6844356d12de9f66923e30d73fc626c
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/libbinutils_2.38-4ubuntu2.14_amd64.deb' libbinutils_2.38-4ubuntu2.14_amd64.deb 662856 MD5Sum:b0259c8e56b0b197c907f81469a5e194
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/libctf-nobfd0_2.38-4ubuntu2.14_amd64.deb' libctf-nobfd0_2.38-4ubuntu2.14_amd64.deb 108850 MD5Sum:d7487ade1ebc8d1a576a76bdb32f6306
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/libctf0_2.38-4ubuntu2.14_amd64.deb' libctf0_2.38-4ubuntu2.14_amd64.deb 102966 MD5Sum:87118e3369a75936cfe1e6e8f25a080d
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.38-4ubuntu2.14_amd64.deb' binutils-x86-64-linux-gnu_2.38-4ubuntu2.14_amd64.deb 2327932 MD5Sum:8222ab604ebfc7f23b31351cf5ae5cd5
+'http://security.ubuntu.com/ubuntu/pool/main/b/binutils/binutils_2.38-4ubuntu2.14_amd64.deb' binutils_2.38-4ubuntu2.14_amd64.deb 3192 MD5Sum:fb6d0e89c0b6c834f59caf3b30422dad

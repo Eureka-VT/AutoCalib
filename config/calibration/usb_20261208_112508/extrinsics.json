@@ -1,0 +1,168 @@
+{
+  "R_left_to_right" :
+  [
+    [
+      0.99991330125141764,
+      0.00018036781292876561,
+      -0.013166527558308643
+    ],
+    [
+      -0.00027468616019035144,
+      0.99997431455275188,
+      -0.0071620375779112419
+    ],
+    [
+      0.013164897569105563,
+      0.0071650333011139692,
+      0.99988766757560765
+    ]
+  ],
+  "T_left_to_right_m" :
+  [
+    0.040900054263694335,
+    -0.00086093129276329028,
+    0.0070092047582649072
+  ],
+  "baseline_m" : 0.041505235727643856,
+  "convention" : "X_right = R_left_to_right * X_left + T_left_to_right_m; left/right refer to image slots",
+  "image_size" :
+  [
+    1920,
+    1080
+  ],
+  "inner_corners" :
+  [
+    8,
+    5
+  ],
+  "left_camera" :
+  {
+    "D" :
+    [
+      -0.33103571674579441,
+      0.11926627161118838,
+      0.00010719373008086718,
+      0.00013699198143159386,
+      -0.020982165036867655
+    ],
+    "K" :
+    [
+      [
+        901.39279151557628,
+        0.0,
+        965.07070308268317
+      ],
+      [
+        0.0,
+        900.23584493978171,
+        555.68068021210433
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "description" : "RTSP calibration; names denote image slots, not verified physical left/right.",
+    "image_size" :
+    [
+      1920,
+      1080
+    ],
+    "model" : "pinhole"
+  },
+  "model" : "pinhole",
+  "right_camera" :
+  {
+    "D" :
+    [
+      -0.3334686906621529,
+      0.11900300750836817,
+      0.00012532679451017858,
+      -0.0001541687465629003,
+      -0.020447961583181455
+    ],
+    "K" :
+    [
+      [
+        917.8977084868427,
+        0.0,
+        976.10910212499482
+      ],
+      [
+        0.0,
+        917.05099771830294,
+        550.2397964659441
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "description" : "RTSP calibration; names denote image slots, not verified physical left/right.",
+    "image_size" :
+    [
+      1920,
+      1080
+    ],
+    "model" : "pinhole"
+  },
+  "schema_version" : 1,
+  "square_size_mm" : 30.0,
+  "swap_sides" : false,
+  "units" : "m",
+  "validation" :
+  {
+    "accepted" : true,
+    "baseline_m" : 0.041505235727643856,
+    "holdout" :
+    [
+      {
+        "id" : "1",
+        "vertical_rms_px" : 1.1039209130958549
+      },
+      {
+        "id" : "9",
+        "vertical_rms_px" : 0.45237606072984987
+      },
+      {
+        "id" : "13",
+        "vertical_rms_px" : 0.59532354127476872
+      },
+      {
+        "id" : "15",
+        "vertical_rms_px" : 1.3741911977190304
+      },
+      {
+        "id" : "0",
+        "vertical_rms_px" : 0.48881225401601985
+      },
+      {
+        "id" : "28",
+        "vertical_rms_px" : 0.43333481344296831
+      }
+    ],
+    "holdout_vertical_rms_px" : 0.82591500063001955,
+    "holdout_views" : 6,
+    "initial_training_views" : 24,
+    "left_rms_px" : 0.34123497501912087,
+    "max_training_view_rms_px" : 2.0,
+    "minimum_training_views" : 15,
+    "model" : "pinhole",
+    "note" : "Holdout excluded from BOTH intrinsic and stereo fitting. Threshold pass is not measured distance accuracy; verify diverse board tilts/coverage and real distances. Horizontal rig, pinhole model only.",
+    "rejected" :
+    [
+      {
+        "id" : "29",
+        "mono_rms_px" : 7.292832158210885
+      }
+    ],
+    "right_corner_reversed_ids" : [],
+    "right_rms_px" : 0.36826125163405588,
+    "stereo_rms_px" : 0.55799386263545814,
+    "training_views" : 23,
+    "worst_remaining_training_view_id" : "2",
+    "worst_remaining_training_view_rms_px" : 0.54597789020348997
+  }
+}

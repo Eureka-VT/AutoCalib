@@ -1,0 +1,31 @@
+{
+  "composite_size": [
+    3840,
+    1080
+  ],
+  "swap_sides": false,
+  "board": {
+    "count_type": "squares",
+    "columns": 9,
+    "rows": 6,
+    "square_size_mm": null
+  },
+  "model": "pinhole",
+  "detector": {
+    "method": "sb",
+    "max_width": 1280
+  },
+  "capture": {
+    "interval_seconds": 1.0,
+    "min_corner_motion": 0.025,
+    "min_sharpness": 40.0
+  },
+  "calibration": {
+    "min_views": 15,
+    "validation_fraction": 0.2,
+    "reject_outliers": true,
+    "max_view_rms_px": 2.0,
+    "outlier_sigma": 3.5,
+    "max_rejection_rounds": 4
+  }
+}
