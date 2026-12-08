@@ -2,12 +2,14 @@
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+import os
+import subprocess
 import sys
 import time
 
 import cv2
-from PySide6.QtCore import QStandardPaths, Qt, QTimer, QUrl
-from PySide6.QtGui import QDesktopServices, QImage, QPixmap
+from PySide6.QtCore import QStandardPaths, Qt, QTimer
+from PySide6.QtGui import QImage, QPixmap
 from PySide6.QtWidgets import (
     QApplication, QCheckBox, QComboBox, QDoubleSpinBox, QFileDialog, QFormLayout,
     QGroupBox, QHBoxLayout, QLabel, QLineEdit, QMainWindow, QMessageBox, QProgressBar,
@@ -27,6 +29,22 @@ def spin(low, high, value):
     return w
 
 
+def desktop_environment():
+    """Prevent the frozen app's private shared libraries from leaking into xdg-open."""
+    env = os.environ.copy()
+    if getattr(sys, "frozen", False):
+        original = env.get("LD_LIBRARY_PATH_ORIG")
+        if original:
+            env["LD_LIBRARY_PATH"] = original
+        else:
+            env.pop("LD_LIBRARY_PATH", None)
+        bundle = str(getattr(sys, "_MEIPASS", ""))
+        for key in ("QT_PLUGIN_PATH", "QT_QPA_PLATFORM_PLUGIN_PATH", "QML2_IMPORT_PATH"):
+            if bundle and bundle in env.get(key, ""):
+                env.pop(key, None)
+    return env
+
+
 class Window(QMainWindow):
     DETECT_INTERVAL = 0.7
 
@@ -44,6 +62,7 @@ class Window(QMainWindow):
         self.detection = None
         self.fitting = None
         self.params = None
+        self.folder_opener = None
         self.rectifier = None
         self.fresh_frame = False
         self.previous_stamp = 0
@@ -147,8 +166,9 @@ class Window(QMainWindow):
         self.count = spin(20, 100, 30)
         self.count.valueChanged.connect(self.progress.setMaximum)
         self.progress.setMaximum(self.count.value())
-        self.folder = QLineEdit(str(Path(QStandardPaths.writableLocation(
-            QStandardPaths.StandardLocation.DocumentsLocation)) / "AutoCalib"))
+        documents = QStandardPaths.writableLocation(QStandardPaths.StandardLocation.DocumentsLocation)
+        self.default_folder = (Path(documents) if documents else Path.home()) / "AutoCalib"
+        self.folder = QLineEdit(str(self.default_folder))
         self.browse = QPushButton("选择…")
         self.browse.clicked.connect(self.choose_folder)
         folder_row = QHBoxLayout()
@@ -185,7 +205,7 @@ class Window(QMainWindow):
         self.lines.toggled.connect(self.redraw)
         form.addRow(self.lines)
         self.open_dir = QPushButton("打开输出目录")
-        self.open_dir.clicked.connect(lambda: QDesktopServices.openUrl(QUrl.fromLocalFile(self.folder.text())))
+        self.open_dir.clicked.connect(self.open_output_folder)
         form.addRow(self.open_dir)
         controls.addStretch(1)
         self.timer = QTimer(self)
@@ -220,10 +240,62 @@ class Window(QMainWindow):
         multiplier = 2 if self.mode.currentData() else 1
         self.shape_hint.setText(f"{self.width.value() * multiplier} × {self.height.value()} px（不会缩放）")
 
+    def output_directory(self, create=False):
+        text = self.folder.text().strip()
+        if not text:
+            raise ValueError("请先选择一个输出目录")
+        path = Path(text).expanduser().absolute()
+        if create:
+            path.mkdir(parents=True, exist_ok=True)
+            self.folder.setText(str(path))
+        return path
+
     def choose_folder(self):
-        path = QFileDialog.getExistingDirectory(self, "选择标定结果目录", self.folder.text())
-        if path:
-            self.folder.setText(path)
+        try:
+            path = self.output_directory()
+        except (ValueError, RuntimeError):
+            path = self.default_folder
+        # The default Documents/AutoCalib doesn't exist on first launch.
+        # The dialog must start in an existing folder, even before the first run.
+        start = next((p for p in (path, *path.parents) if p.is_dir()), Path.home())
+        chosen = QFileDialog.getExistingDirectory(
+            self, "选择标定结果目录", str(start),
+            QFileDialog.Option.ShowDirsOnly | QFileDialog.Option.DontUseNativeDialog,
+        )
+        if chosen:
+            self.folder.setText(chosen)
+            self.message.setText(f"标定输出目录：{chosen}")
+
+    def open_output_folder(self):
+        if self.folder_opener:
+            self.message.setText("正在打开输出目录…")
+            return
+        try:
+            path = self.output_directory(create=True)
+            self.launch_file_manager(path)
+        except (OSError, ValueError, RuntimeError) as exc:
+            self.message.setText(f"无法打开输出目录：{exc}")
+
+    def launch_file_manager(self, path):
+        if sys.platform == "win32":
+            os.startfile(str(path))
+            self.message.setText(f"已打开输出目录：{path}")
+        else:
+            proc = subprocess.Popen(["xdg-open", str(path)], env=desktop_environment(),
+                                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            self.folder_opener = proc, path
+            self.message.setText(f"正在打开输出目录：{path}")
+
+    def poll_output_folder(self):
+        if self.folder_opener:
+            proc, path = self.folder_opener
+            status = proc.poll()
+            if status is not None:
+                self.folder_opener = None
+                if status == 0:
+                    self.message.setText(f"已打开输出目录：{path}")
+                else:
+                    self.message.setText(f"文件管理器未能打开，请手动打开：{path}（退出码 {status}）")
 
     def redraw(self, *_):
         self.changed = True
@@ -288,8 +360,10 @@ class Window(QMainWindow):
         else:
             if self.reader is None or not self.fresh_frame:
                 return
-            if not self.folder.text().strip():
-                self.message.setText("请选一个输出目录")
+            try:
+                self.capture_directory = self.output_directory(create=True)
+            except (OSError, ValueError, RuntimeError) as exc:
+                self.message.setText(f"输出目录不可用：{exc}")
                 return
             self.rectifier = None
             self.board = Board(self.columns.value(), self.rows.value(), self.square.value())
@@ -345,6 +419,7 @@ class Window(QMainWindow):
         self.update_buttons()
 
     def poll(self):
+        self.poll_output_folder()
         if self.closing:
             if (self.reader and self.reader.snapshot()[2]) or (self.detection and not self.detection[0].done()):
                 return
@@ -363,7 +438,7 @@ class Window(QMainWindow):
                     self.progress.setValue(len(self.gate.samples))
                     if len(self.gate.samples) >= self.count.value():
                         self.fitting = self.pool.submit(run_and_save, self.gate.samples, self.spec.size,
-                                                        self.board, self.spec.stereo, self.folder.text().strip())
+                                                        self.board, self.spec.stereo, self.capture_directory)
                         self.gate = self.display_points = None
                         self.message.setText("已采足样本，正在标定并用留出帧验证…")
                         self.update_buttons()
